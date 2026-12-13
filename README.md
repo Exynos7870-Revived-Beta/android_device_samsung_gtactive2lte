@@ -1,6 +1,6 @@
-# TWRP for the Samsung Galaxy J7 2016
+# TWRP for the Samsung Galaxy Tab Active 2
 
-TWRP device tree for Samsung Galaxy J7 2016 (`gtactive2lte`), based on the TWRP AOSP 12.1 manifest.
+TWRP device tree for Samsung Galaxy Tab Active 2 (`gtactive2lte`, Exynos 7870), based on Android 12.1.
 
 ## Build
 ```bash
