@@ -108,3 +108,7 @@ $(call inherit-product, device/samsung/universal7870-common/device-common.mk)
 $(call inherit-product-if-exists, vendor/samsung/gtactive2lte/gtactive2lte-vendor.mk)
 
 PRODUCT_CHARACTERISTICS := tablet
+
+# S-Pen (Wacom EMR)
+PRODUCT_COPY_FILES += \
+    $(DEVICE_PATH)/configs/idc/sec_e-pen.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/sec_e-pen.idc
